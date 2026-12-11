@@ -633,3 +633,24 @@ footer .tag{font-family:'Playfair Display',serif;font-style:italic;color:var(--s
 .rc-dots{display:flex;gap:7px;align-items:center}
 .rc-dot{width:7px;height:7px;border-radius:50%;background:var(--line);border:none;cursor:pointer;padding:0;transition:background .2s,transform .2s}
 .rc-dot.active{background:var(--sage-deep);transform:scale(1.3)}
+
+/* Header: room between logo and menu; switch to the menu button before the
+   desktop menu runs out of space (laptops and tablets) */
+.nav .logo{margin-right:24px}
+@media(min-width:1181px) and (max-width:1399px){
+  nav li:has(> a[href="/faq/"]),nav li:has(> a[href="/blog/"]){display:none}
+}
+@media(max-width:1180px){
+  li.nav-hide-desk{display:list-item}
+  .nav .btn{display:none}
+  .nav-toggle{display:flex}
+  header{position:relative}
+  nav{position:absolute;top:100%;left:0;right:0;background:var(--cream);border-bottom:2px solid var(--line);box-shadow:0 8px 24px rgba(59,68,48,.10);max-height:0;overflow:hidden;transition:max-height .32s cubic-bezier(.4,0,.2,1);z-index:49}
+  nav.open{max-height:calc(100vh - 84px);overflow-y:auto}
+  nav ul{display:flex!important;flex-direction:column;padding:8px 24px 0;gap:0}
+  nav ul li{border-bottom:1px solid var(--line)}
+  nav ul li:last-child{border-bottom:none}
+  nav ul a{display:block;padding:16px 0;font-size:16px;letter-spacing:.02em;border-bottom:none}
+  .nav-mobile-ctas{display:flex;flex-direction:column;gap:10px;padding:16px 24px 24px}
+  .nav-mobile-ctas .btn{display:block!important;text-align:center;padding:16px;font-size:13px}
+}

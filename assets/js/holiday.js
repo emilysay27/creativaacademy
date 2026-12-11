@@ -61,6 +61,7 @@
     '.xmas-garland{position:absolute;left:0;right:0;bottom:-22px;height:28px;overflow:hidden;pointer-events:none;z-index:1;background:' + garland + ' repeat-x 0 0/94px 28px}' +
     '.xmas-garland span{position:absolute;top:11px;width:7px;height:10px;border-radius:50%/40% 40% 60% 60%}' +
     '.xmas-garland span::before{content:"";position:absolute;top:-2px;left:2px;width:3px;height:3px;background:#5d6352;border-radius:1px}' +
+    'header:has(nav.open) .xmas-garland{display:none}' +
     '@keyframes xmasTwinkle{0%,100%{opacity:1;filter:brightness(1.15)}50%{opacity:.4;filter:brightness(.8)}}' +
     '.divider span.xmas-holly{display:inline-flex;font-size:0}' +
     '.xmas-ornaments{position:absolute;top:0;right:7%;display:flex;gap:26px;pointer-events:none;z-index:2}' +
