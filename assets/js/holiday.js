@@ -22,7 +22,7 @@
   function banner() {
     var y = now.getFullYear(), m = now.getMonth(), d = now.getDate();
     var before = function (mm, dd) { return y < 2026 || (y === 2026 && (m < mm || (m === mm && d <= dd))); };
-    if (before(11, 15)) return { text: '🎄 Christmas Show · Tuesday, Dec. 15 at 6:00pm · MAS Academy', link: 'See the December calendar' };
+    if (before(11, 17)) return { text: '🎄 Christmas Show · Thursday, Dec. 17 at 6:00pm · Early dismissal at 2:00pm', link: 'See the December calendar' };
     if (before(11, 20)) return { text: '🎅 Merry Christmas from all of us at Creativa! Winter break is Dec. 21 – Jan. 1', link: 'See the December calendar' };
     if (y === 2026) return { text: '❄️ Merry Christmas from all of us at Creativa! School is closed for winter break until Jan. 1', link: null };
     return { text: '✨ Happy New Year from all of us at Creativa Academy!', link: null };
