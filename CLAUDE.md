@@ -19,6 +19,9 @@ The owner edits this site only by asking Claude. She is not technical: explain i
 - Keep the texting consent line (`class="sms-note"`) under every phone field.
 - `SUPABASE_ANON_KEY` in `js/registration.js` is the public "anon" key and is meant to be there. Never add service keys, tokens, `.env` files, or family/staff personal information: this repository is public.
 
+## Browser caching
+- Files under `/assets/` are cached by browsers for a year (`netlify.toml`). After changing one, give it a new file name, or for `assets/js/holiday.js` change the `?v=` date in every page's `<script src="/assets/js/holiday.js?v=...">`. Otherwise visitors keep seeing the old file.
+
 ## Facts to keep consistent across pages
 - Music and yoga are **monthly**. Spanish circle time is daily.
 - No infant care. The youngest classroom is 15–17 months (toddlers).
