@@ -22,7 +22,7 @@
   var enabled = true;
 
   var EVENTS = [
-    { from: '2026-12-28', to: '2027-01-03', text: '✨ Happy New Year from all of us at Creativa! Winter break: school is closed through Friday,\u00a0Jan.\u00a01', link: 'See the January calendar', href: '/calendar/' },
+    { from: '2026-12-28', to: '2027-01-03', text: '✨ Happy New Year from all of us at Creativa! See you back at school Monday,\u00a0Jan.\u00a04', link: 'See the January calendar', href: '/calendar/' },
     { date: '2027-01-06', text: '🚂 New Year\'s Train · Wednesday, Jan.\u00a06 · Come wearing a nice outfit' },
     { date: '2027-01-08', text: '🦁 Safari Scavenger Hunt · Friday,\u00a0Jan.\u00a08 · Wear your safari outfit' },
     { date: '2027-01-13', text: '📖 Storytelling with Susan the Librarian · Wednesday, Jan.\u00a013' },
