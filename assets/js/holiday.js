@@ -86,15 +86,15 @@
     '<ellipse cx="121" cy="101" rx="10" ry="4.2" fill="#F1E6C8" stroke="#5C6B44" stroke-width="1.2"/><circle cx="112" cy="99.5" r="3.6" fill="#F1E6C8" stroke="#5C6B44" stroke-width="1.2"/>' +
     '<circle cx="112" cy="99.5" r="6.8" fill="none" stroke="#C9A547" stroke-width="1.2"/></svg>',
     winter: art('Snowy pine trees under the moon',
-      '<circle cx="186" cy="26" r="13" fill="#C9D6E0"/><circle cx="192" cy="21" r="12" fill="#F7F4EC"/>' +
+      '<circle cx="186" cy="26" r="13" fill="#B8D6EC"/><circle cx="192" cy="21" r="12" fill="#F7F4EC"/>' +
       '<g fill="#C9A547"><circle cx="58" cy="18" r="1.6"/><circle cx="150" cy="12" r="1.3"/><circle cx="210" cy="52" r="1.2"/><circle cx="34" cy="44" r="1.2"/></g>' +
-      '<g fill="#B9C6D2"><circle cx="90" cy="20" r="2"/><circle cx="122" cy="34" r="1.6"/><circle cx="70" cy="52" r="1.4"/><circle cx="168" cy="58" r="1.8"/><circle cx="44" cy="76" r="1.5"/><circle cx="204" cy="86" r="1.6"/></g>' +
+      '<g fill="#A7CBE6"><circle cx="90" cy="20" r="2"/><circle cx="122" cy="34" r="1.6"/><circle cx="70" cy="52" r="1.4"/><circle cx="168" cy="58" r="1.8"/><circle cx="44" cy="76" r="1.5"/><circle cx="204" cy="86" r="1.6"/></g>' +
       tree(120, 104, 74, 22) + tree(82, 108, 52, 16) + tree(158, 108, 58, 17) +
-      '<path d="M22 118 C60 104 92 110 120 112 C150 114 182 104 218 118Z" fill="#EEF3F7" stroke="#B9C6D2" stroke-width="1.5"/>'),
+      '<path d="M22 118 C60 104 92 110 120 112 C150 114 182 104 218 118Z" fill="#EAF3FA" stroke="#B8D6EC" stroke-width="1.5"/>'),
     valentine: art('Two hearts',
       '<path d="M40 70 C70 40 170 40 200 70" stroke="#C9A547" stroke-width="1.4" fill="none" stroke-dasharray="2 5" stroke-linecap="round"/>' +
-      '<g transform="translate(78 26) scale(3.4)">' + '<path d="M12 21s-7.2-4.5-9.4-8.8C1 8.9 3 5.3 6.6 5.3c2 0 3.5 1.2 4.4 2.7h2c.9-1.5 2.4-2.7 4.4-2.7 3.6 0 5.6 3.6 4 6.9C19.2 16.5 12 21 12 21z" fill="#B5475A"/>' + '</g>' +
-      '<g transform="translate(128 46) scale(2.4)">' + '<path d="M12 21s-7.2-4.5-9.4-8.8C1 8.9 3 5.3 6.6 5.3c2 0 3.5 1.2 4.4 2.7h2c.9-1.5 2.4-2.7 4.4-2.7 3.6 0 5.6 3.6 4 6.9C19.2 16.5 12 21 12 21z" fill="#E7A9B4" stroke="#F7F4EC" stroke-width=".8"/>' + '</g>' +
+      '<g transform="translate(78 26) scale(3.4)">' + '<path d="M12 21s-7.2-4.5-9.4-8.8C1 8.9 3 5.3 6.6 5.3c2 0 3.5 1.2 4.4 2.7h2c.9-1.5 2.4-2.7 4.4-2.7 3.6 0 5.6 3.6 4 6.9C19.2 16.5 12 21 12 21z" fill="#EBA3B5"/>' + '</g>' +
+      '<g transform="translate(128 46) scale(2.4)">' + '<path d="M12 21s-7.2-4.5-9.4-8.8C1 8.9 3 5.3 6.6 5.3c2 0 3.5 1.2 4.4 2.7h2c.9-1.5 2.4-2.7 4.4-2.7 3.6 0 5.6 3.6 4 6.9C19.2 16.5 12 21 12 21z" fill="#F8D3DC" stroke="#F7F4EC" stroke-width=".8"/>' + '</g>' +
       '<g fill="#C9A547"><path d="M60 30 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z"/><path d="M190 24 l1.5 4 4 1.5 -4 1.5 -1.5 4 -1.5 -4 -4 -1.5 4 -1.5z"/><path d="M196 96 l1.2 3 3 1.2 -3 1.2 -1.2 3 -1.2 -3 -3 -1.2 3 -1.2z"/></g>'),
     spring: art('Tulips in bloom',
       '<circle cx="196" cy="28" r="12" fill="#F2D98B"/>' +
@@ -119,22 +119,22 @@
       foot: 'Merry Christmas & Happy New Year from the Creativa family', footColor: '#A63D32'
     },
     winter: {
-      banner: { bg: '#2F4152', fg: '#EEF3F7', link: '#C9D6E0', text: '❄️ Wishing you a cozy winter from all of us at Creativa', linkText: 'See this month\'s calendar', href: '/calendar/' },
-      strip: { icon: 'snowflake', colors: ['#7F9BB3', '#B9C6D2', '#C9A547', '#9FB4C7'], size: 13 },
-      fall: { glyphs: ['❄', '❅', '•'], colors: ['#A9BCCB', '#C9D6E0', '#B9C6D2'] },
-      divider: ICON.snowflake('#7F9BB3', 18),
-      hang: [[70, 'snowflake', '#7F9BB3', 30], [120, 'snowflake', '#C9A547', 22], [45, 'snowflake', '#B9C6D2', 26], [95, 'snowflake', '#9FB4C7', 20]],
-      cards: ['#7F9BB3', '#C9A547', '#B9C6D2'], hl: '#2F4152', hlAccent: '#C9D6E0',
-      foot: 'Wishing you a cozy winter from the Creativa family', footColor: '#4D6A82'
+      banner: { bg: '#DCEAF5', fg: '#3B4430', link: '#3F6C8F', text: '❄️ Wishing you a cozy winter from all of us at Creativa', linkText: 'See this month\'s calendar', href: '/calendar/' },
+      strip: { icon: 'snowflake', colors: ['#8FBCDD', '#B8D6EC', '#C9A547', '#A7CBE6'], size: 13 },
+      fall: { glyphs: ['❄', '❅', '•'], colors: ['#9CC3E0', '#BFD9EC', '#A7CBE6'] },
+      divider: ICON.snowflake('#7FB0D6', 18),
+      hang: [[70, 'snowflake', '#8FBCDD', 30], [120, 'snowflake', '#C9A547', 22], [45, 'snowflake', '#B8D6EC', 26], [95, 'snowflake', '#A7CBE6', 20]],
+      cards: ['#9CC3E0', '#C9A547', '#C6DDEE'], hl: '#DCEAF5', hlAccent: '#3F6C8F', hlText: '#3B4430',
+      foot: 'Wishing you a cozy winter from the Creativa family', footColor: '#4D7FA6'
     },
     valentine: {
-      banner: { bg: '#7A2E3B', fg: '#FBEFF1', link: '#F3C7CF', text: '💕 Happy Valentine\'s month from all of us at Creativa!', linkText: 'See this month\'s calendar', href: '/calendar/' },
-      strip: { icon: 'heart', colors: ['#B5475A', '#E7A9B4', '#C9A547', '#D9677F'], size: 12 },
-      fall: { glyphs: ['♥', '❤'], colors: ['#E7A9B4', '#D9677F', '#F3C7CF'] },
-      divider: ICON.heart('#B5475A', 16),
-      hang: [[70, 'heart', '#B5475A', 30], [120, 'heart', '#E7A9B4', 24], [45, 'heart', '#C9A547', 22], [95, 'heart', '#D9677F', 20]],
-      cards: ['#B5475A', '#E7A9B4', '#C9A547'], hl: '#7A2E3B', hlAccent: '#F3C7CF',
-      foot: 'With love from the Creativa family', footColor: '#B5475A'
+      banner: { bg: '#F8DDE4', fg: '#3B4430', link: '#A8445A', text: '💕 Happy Valentine\'s month from all of us at Creativa!', linkText: 'See this month\'s calendar', href: '/calendar/' },
+      strip: { icon: 'heart', colors: ['#EBA3B5', '#F5C9D4', '#C9A547', '#E48CA3'], size: 12 },
+      fall: { glyphs: ['♥', '❤'], colors: ['#F2B8C6', '#EBA3B5', '#F8D3DC'] },
+      divider: ICON.heart('#E48CA3', 16),
+      hang: [[70, 'heart', '#EBA3B5', 30], [120, 'heart', '#F5C9D4', 24], [45, 'heart', '#C9A547', 22], [95, 'heart', '#E48CA3', 20]],
+      cards: ['#EBA3B5', '#C9A547', '#F5C9D4'], hl: '#F8DDE4', hlAccent: '#A8445A', hlText: '#3B4430',
+      foot: 'With love from the Creativa family', footColor: '#C2566E'
     },
     spring: {
       banner: { bg: '#E9EFE0', fg: '#3B4430', link: '#5C6B44', text: '🌷 Happy spring from Creativa! Now enrolling for 2027–2028', linkText: 'Schedule a tour', href: '/tour/' },
@@ -187,6 +187,7 @@
     '.month-events .event-card:nth-child(3n){border-top-color:' + S.cards[2] + '}' +
     '.month-events .event-card.highlight{background:' + S.hl + ';border-top-color:' + S.hlAccent + '}' +
     '.month-events .event-card.highlight .event-date{color:' + S.hlAccent + '}' +
+    (S.hlText ? '.month-events .event-card.highlight,.month-events .event-card.highlight .event-body h4{color:' + S.hlText + '}.month-events .event-card.highlight .event-body p{color:rgba(59,68,48,.78)}' : '') +
     '.sea-foot{font-family:"Playfair Display",serif;font-style:italic;color:' + S.footColor + ';font-size:17px;margin-top:10px}' +
     '.sea-art{display:block;margin:0 auto 14px;max-width:62vw;height:auto}' +
     '.sea-fall{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:40}' +
