@@ -22,16 +22,16 @@
   var enabled = true;
 
   var EVENTS = [
-    { from: '2026-12-28', to: '2027-01-03', text: '✨ Happy New Year from all of us at Creativa! Winter break: school is closed through Friday, Jan. 1', link: 'See the January calendar', href: '/calendar/' },
-    { date: '2027-01-06', text: '🚂 New Year\'s Train · Wednesday, Jan. 6 · Come wearing a nice outfit' },
-    { date: '2027-01-08', text: '🦁 Safari Scavenger Hunt · Friday, Jan. 8 · Wear your safari outfit' },
-    { date: '2027-01-13', text: '📖 Storytelling with Susan the Librarian · Wednesday, Jan. 13' },
-    { date: '2027-01-14', text: '💯 100 Days of School · Thursday, Jan. 14 · Dress up as a 100-year-old!' },
-    { date: '2027-01-15', text: '🍎 No school for VPK · Friday, Jan. 15 · Teacher Planning Day' },
-    { date: '2027-01-18', text: '🕊️ School is closed Monday, Jan. 18 for Martin Luther King Jr. Day' },
-    { date: '2027-01-20', text: '🧘 Yoga Class · Wednesday, Jan. 20 · Friday shirt & comfy bottoms' },
-    { date: '2027-01-27', text: '🎵 Music Class · Wednesday, Jan. 27' },
-    { date: '2027-01-29', text: '📚 Book Character Parade · Friday, Jan. 29 · Dress as your favorite book character!' }
+    { from: '2026-12-28', to: '2027-01-03', text: '✨ Happy New Year from all of us at Creativa! Winter break: school is closed through Friday,\u00a0Jan.\u00a01', link: 'See the January calendar', href: '/calendar/' },
+    { date: '2027-01-06', text: '🚂 New Year\'s Train · Wednesday, Jan.\u00a06 · Come wearing a nice outfit' },
+    { date: '2027-01-08', text: '🦁 Safari Scavenger Hunt · Friday,\u00a0Jan.\u00a08 · Wear your safari outfit' },
+    { date: '2027-01-13', text: '📖 Storytelling with Susan the Librarian · Wednesday, Jan.\u00a013' },
+    { date: '2027-01-14', text: '💯 100 Days of School · Thursday, Jan.\u00a014 · Dress up as a 100-year-old!' },
+    { date: '2027-01-15', text: '🍎 No school for VPK · Friday,\u00a0Jan.\u00a015 · Teacher Planning Day' },
+    { date: '2027-01-18', text: '🕊️ School is closed Monday, Jan.\u00a018 for Martin Luther King Jr. Day' },
+    { date: '2027-01-20', text: '🧘 Yoga Class · Wednesday, Jan.\u00a020 · Friday shirt & comfy bottoms' },
+    { date: '2027-01-27', text: '🎵 Music Class · Wednesday, Jan.\u00a027' },
+    { date: '2027-01-29', text: '📚 Book Character Parade · Friday,\u00a0Jan.\u00a029 · Dress as your favorite book character!' }
   ];
 
   var now = new Date();
@@ -120,7 +120,7 @@
     },
     winter: {
       banner: { bg: '#DCEAF5', fg: '#3B4430', link: '#3F6C8F', text: '❄️ Wishing you a cozy winter from all of us at Creativa', linkText: 'See this month\'s calendar', href: '/calendar/' },
-      strip: { icon: 'snowflake', colors: ['#8FBCDD', '#B8D6EC', '#C9A547', '#A7CBE6'], size: 13 },
+      strip: { icon: 'snowflake', colors: ['#8FBCDD', '#B8D6EC', '#C9A547', '#A7CBE6'], size: 22 },
       fall: { glyphs: ['❄', '❅', '•'], colors: ['#9CC3E0', '#BFD9EC', '#A7CBE6'] },
       divider: ICON.snowflake('#7FB0D6', 18),
       hang: [[70, 'snowflake', '#8FBCDD', 30], [120, 'snowflake', '#C9A547', 22], [45, 'snowflake', '#B8D6EC', 26], [95, 'snowflake', '#A7CBE6', 20]],
@@ -129,7 +129,7 @@
     },
     valentine: {
       banner: { bg: '#F8DDE4', fg: '#3B4430', link: '#A8445A', text: '💕 Happy Valentine\'s month from all of us at Creativa!', linkText: 'See this month\'s calendar', href: '/calendar/' },
-      strip: { icon: 'heart', colors: ['#EBA3B5', '#F5C9D4', '#C9A547', '#E48CA3'], size: 12 },
+      strip: { icon: 'heart', colors: ['#EBA3B5', '#F5C9D4', '#C9A547', '#E48CA3'], size: 20 },
       fall: { glyphs: ['♥', '❤'], colors: ['#F2B8C6', '#EBA3B5', '#F8D3DC'] },
       divider: ICON.heart('#E48CA3', 16),
       hang: [[70, 'heart', '#EBA3B5', 30], [120, 'heart', '#F5C9D4', 24], [45, 'heart', '#C9A547', 22], [95, 'heart', '#E48CA3', 20]],
@@ -138,7 +138,7 @@
     },
     spring: {
       banner: { bg: '#E9EFE0', fg: '#3B4430', link: '#5C6B44', text: '🌷 Happy spring from Creativa! Now enrolling for 2027–2028', linkText: 'Schedule a tour', href: '/tour/' },
-      strip: { icon: 'flower', colors: ['#E59AB0', '#F2D98B', '#D9677F', '#C9D6A8'], size: 13 },
+      strip: { icon: 'flower', colors: ['#E59AB0', '#F2D98B', '#D9677F', '#C9D6A8'], size: 20 },
       fall: { glyphs: ['✿', '❀', '•'], colors: ['#E59AB0', '#F3C7CF', '#E8C55A'] },
       divider: ICON.flower('#E59AB0', 18),
       hang: [[70, 'flower', '#E59AB0', 30], [120, 'flower', '#E8C55A', 24], [45, 'flower', '#D9677F', 24], [95, 'flower', '#C9D6A8', 20]],
@@ -166,13 +166,13 @@
   var css =
     '.sea-banner{background:' + b.bg + ';color:' + b.fg + ';text-align:center;font-size:13px;letter-spacing:.05em;padding:8px 16px;border-bottom:1px solid rgba(201,165,71,.4)}' +
     '.sea-banner a{color:' + b.link + ';border-bottom:1px solid currentColor;margin-left:8px;white-space:nowrap}' +
-    '.sea-strip{position:absolute;left:0;right:0;bottom:-22px;height:28px;overflow:hidden;pointer-events:none;z-index:1}' +
-    '.sea-strip.garland{background:' + GARLAND + ' repeat-x 0 0/94px 28px}' +
+    '.sea-strip{position:absolute;left:0;right:0;bottom:-38px;height:44px;overflow:hidden;pointer-events:none;z-index:1}' +
+    '.sea-strip.garland{background:' + GARLAND + ' repeat-x 0 0/128px 38px}' +
     '.sea-strip.wire::before{content:"";position:absolute;left:0;right:0;top:3px;height:1px;background:rgba(59,68,48,.28)}' +
-    '.sea-strip .bulb{position:absolute;top:11px;width:7px;height:10px;border-radius:50%/40% 40% 60% 60%}' +
+    '.sea-strip .bulb{position:absolute;top:15px;width:9px;height:13px;border-radius:50%/40% 40% 60% 60%}' +
     '.sea-strip .bulb::before{content:"";position:absolute;top:-2px;left:2px;width:3px;height:3px;background:#5d6352;border-radius:1px}' +
     '.sea-strip .item{position:absolute;top:3px;display:flex;flex-direction:column;align-items:center}' +
-    '.sea-strip .item::before{content:"";width:1px;height:5px;background:rgba(59,68,48,.28)}' +
+    '.sea-strip .item::before{content:"";width:1px;height:8px;background:rgba(59,68,48,.28)}' +
     'header:has(nav.open) .sea-strip{display:none}' +
     '@keyframes seaTwinkle{0%,100%{opacity:1;filter:brightness(1.12)}50%{opacity:.45;filter:brightness(.85)}}' +
     '@keyframes seaSway{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}' +
@@ -223,11 +223,11 @@
       var width = Math.max(window.innerWidth, 1400), i, el;
       if (S.strip === 'garland') {
         g.className = 'sea-strip garland';
-        for (i = 0; i < Math.ceil(width / 40); i++) {
+        for (i = 0; i < Math.ceil(width / 48); i++) {
           el = document.createElement('span');
           el.className = 'bulb';
           var c = S.bulbs[i % S.bulbs.length];
-          el.style.left = (i * 40 + 16) + 'px';
+          el.style.left = (i * 48 + 18) + 'px';
           el.style.background = c;
           el.style.boxShadow = '0 0 7px ' + c;
           if (!reduce) el.style.animation = 'seaTwinkle ' + (1.6 + (i % 5) * 0.35) + 's ease-in-out ' + ((i * 0.37) % 2) + 's infinite';
@@ -235,11 +235,11 @@
         }
       } else {
         g.className = 'sea-strip wire';
-        for (i = 0; i < Math.ceil(width / 46); i++) {
+        for (i = 0; i < Math.ceil(width / 58); i++) {
           el = document.createElement('span');
           el.className = 'item';
-          el.style.left = (i * 46 + 18) + 'px';
-          el.innerHTML = ICON[S.strip.icon](S.strip.colors[i % S.strip.colors.length], S.strip.size - (i % 3 === 1 ? 3 : 0));
+          el.style.left = (i * 58 + 20) + 'px';
+          el.innerHTML = ICON[S.strip.icon](S.strip.colors[i % S.strip.colors.length], S.strip.size - (i % 3 === 1 ? 5 : 0));
           if (!reduce) el.style.animation = 'seaTwinkle ' + (2.2 + (i % 4) * 0.4) + 's ease-in-out ' + ((i * 0.41) % 2) + 's infinite';
           g.appendChild(el);
         }
